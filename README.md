@@ -24,4 +24,4 @@ Locked-BOM industrial SSDs, high-endurance Micro SD, DDR4/DDR5 modules, and BGA 
 
 ## Open Engineering Reference Guides
 
-See our public reference repository: **[veltbit-industrial-storage-guides](https://github.com/wolfjackal67-dot/veltbit-industrial-storage-guides)**
+See our public reference repository: **[veltbit-industrial-storage-guides](https://github.com/veltbit/veltbit-industrial-storage-guides)**
